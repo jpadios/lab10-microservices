@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>MicroMarket Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MicroMarket Admin</h1>
+    <nav>
+      <button onclick="showPage('dashboard')">🏠 Dashboard</button>
+      <button onclick="showPage('products')">📦 Products</button>
+      <button onclick="showPage('customers')">👤 Customers</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Dashboard -->
+    <section id="dashboard" class="page">
+      <h2>Welcome</h2>
+      <div class="stats">
+        <div class="stat-card">
+          <h3 id="productCount">0</h3>
+          <p>Products</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="customerCount">0</h3>
+          <p>Customers</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="page hidden">
+      <h2>📦 Products</h2>
+      <form id="productForm">
+        <input type="text" id="productName" placeholder="Product Name" required>
+        <input type="number" id="productPrice" placeholder="Price" required>
+        <button type="submit">Add Product</button>
+      </form>
+      <ul id="productList" class="data-list"></ul>
+    </section>
+
+    <!-- Customers -->
+    <section id="customers" class="page hidden">
+      <h2>👤 Customers</h2>
+      <form id="customerForm">
+        <input type="text" id="customerName" placeholder="Customer Name" required>
+        <input type="email" id="customerEmail" placeholder="Email" required>
+        <button type="submit">Add Customer</button>
+      </form>
+      <ul id="customerList" class="data-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MicroMarket Admin</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
